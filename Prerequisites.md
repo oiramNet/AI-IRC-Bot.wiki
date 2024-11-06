@@ -1,4 +1,3 @@
-# Prerequisites
 1. Create an account and obtain your API key
    ChatGPT (OpenAI): https://platform.openai.com/account/api-keys
    Claude (Anthropic): https://console.anthropic.com/settings/keys
